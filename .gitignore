@@ -1,0 +1,46 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Cryptographic keys & certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Databases & local data stores
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.sql
+
+# Data exports & documents (prevent accidental PHI/PII or client artifacts)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.pdf
+*.docx
+raw-exports/
+private-notes/
+client-artifacts/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
