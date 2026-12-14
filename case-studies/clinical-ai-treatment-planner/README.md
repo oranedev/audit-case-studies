@@ -34,13 +34,13 @@ This technical audit evaluated architectural trust boundaries, data minimization
 
 ## 4. Redacted Engineering Milestones (PR Summary)
 
-Because the underlying repository is private, pull requests are referenced using redacted IDs and placeholder links.
+Because the underlying repository is private, pull requests are referenced by redacted numeric IDs with direct confidentiality-boundary notes and sanitized summaries.
 
 | PR ID | Milestone | Status | Primary Governance & Security Outcome | Reference |
 | :--- | :--- | :--- | :--- | :--- |
-| **PR #16** | Fail-Closed Security & Log Hygiene | Verified (Audit Remediation) | Enforced fail-closed production auth and admin key checks (UTF-8 constant-time comparison), strict CORS allowlist (wildcard rejection), `LOG_LEVEL` enforcement, identity/payload log stripping, length-only JSON error logging, and regression tests. | `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]` |
-| **PR #17** | Read-Only Clinical Plan Review Window & Roadmap | Merged | Introduced versioned presentation model, read-only local desktop review UI, optional local file export, and staged delivery gates separating viewing from PMS write-back. | `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]` |
-| **PR #18** | Local Clinician Review Lifecycle & Approval Gates | Merged | Added practice/database-scoped patient locks, immutable AI draft vs. clinician-edited revision tracking, automatic approval invalidation on edit or patient re-selection, pre-persistence rejection of failed model outputs, and write-back disabled by default. | `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]` |
+| **PR #16** | Fail-Closed Security & Log Hygiene | Verified (Audit Remediation) | Enforced fail-closed production auth and admin key checks (UTF-8 constant-time comparison), strict CORS allowlist (wildcard rejection), `LOG_LEVEL` enforcement, identity/payload log stripping, length-only JSON error logging, and regression tests. | PR #16 (Private repo — redacted under confidentiality agreement; [sanitized summary](evidence/pr-evidence-log.md#pr-16--fail-closed-security--log-hygiene)) |
+| **PR #17** | Read-Only Clinical Plan Review Window & Roadmap | Merged | Introduced versioned presentation model, read-only local desktop review UI, optional local file export, and staged delivery gates separating viewing from PMS write-back. | PR #17 (Private repo — redacted under confidentiality agreement; [sanitized summary](evidence/pr-evidence-log.md#pr-17--read-only-clinical-plan-review-window--roadmap)) |
+| **PR #18** | Local Clinician Review Lifecycle & Approval Gates | Merged | Added practice/database-scoped patient locks, immutable AI draft vs. clinician-edited revision tracking, automatic approval invalidation on edit or patient re-selection, pre-persistence rejection of failed model outputs, and write-back disabled by default. | PR #18 (Private repo — redacted under confidentiality agreement; [sanitized summary](evidence/pr-evidence-log.md#pr-18--local-clinician-review-lifecycle--approval-gates)) |
 
 ## 5. Key Takeaways & Honest Status
 

@@ -6,7 +6,7 @@ This log records the sanitized engineering governance milestones verified during
 
 ## PR #16 — Fail-Closed Security & Log Hygiene
 
-- **Reference**: `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]`
+- **Reference**: Redacted private repo — PR #16, verification evidence available on request.
 - **Status**: Verified (Security & Privacy Remediation)
 - **Frameworks Addressed**: Ontario PHIPA (Safeguards), PIPEDA (Safeguards), NIST AI RMF (`MANAGE 2.2`, `MANAGE 4.1`)
 
@@ -33,7 +33,7 @@ This log records the sanitized engineering governance milestones verified during
 
 ## PR #17 — Read-Only Clinical Plan Review Window & Roadmap
 
-- **Reference**: `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]`
+- **Reference**: Redacted private repo — PR #17, verification evidence available on request.
 - **Status**: Merged
 - **Frameworks Addressed**: NIST AI RMF (`MAP 3.5`, `MANAGE 2.3`), ISO/IEC 42001 (Human Oversight & Transparency)
 
@@ -54,7 +54,7 @@ This log records the sanitized engineering governance milestones verified during
 
 ## PR #18 — Local Clinician Review Lifecycle & Approval Gates
 
-- **Reference**: `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]`
+- **Reference**: Redacted private repo — PR #18, verification evidence available on request.
 - **Status**: Merged
 - **Frameworks Addressed**: Ontario PHIPA (Accuracy & Integrity), NIST AI RMF (`GOVERN 1.4`, `MANAGE 2.4`), ISO/IEC 42001 (AI Lifecycle Traceability)
 

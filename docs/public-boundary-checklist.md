@@ -9,7 +9,7 @@ This repository is public and must remain strictly anonymized. Run every check i
 - [ ] No real patient names, initials, chart numbers, MRNs, dates of birth, or clinical notes.
 - [ ] No real clinic names, healthcare organization names, or geographic clinic addresses.
 - [ ] No client, founder, partner, or reviewer personal names or email addresses.
-- [ ] No private GitHub organization names, private repository owner handles, or live links to private repositories (use `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]` placeholders).
+- [ ] No private GitHub organization names, private repository owner handles, live links to private repositories, or unreplaced link placeholders (state the confidentiality boundary in plain prose, e.g., `Redacted private repo — PR #16, verification evidence available on request.`).
 - [ ] No real identity-provider tenant domains (e.g., custom Auth0 tenants), Stripe account IDs, or production hostnames.
 
 ## 2. Local Environment & Workstation Path Check

@@ -18,7 +18,7 @@ This repository operates under a **fail-closed public-boundary policy**. Any art
 2. **Zero PHI / PII / Client Identifiers**: No real patient names, chart/MRN numbers, dates of birth, clinic names, founder or partner names, private repository owner handles, email addresses, or workstation file paths appear anywhere in this repository.
 3. **Zero Secrets or Live Endpoints**: No `.env` files, API keys, webhook secrets, identity-provider tenant domains, database connection strings, or private internal URLs are committed.
 4. **Honest Claim Boundaries**: Every case study explicitly separates **verified technical controls** (evidenced by code review and automated tests) from **uncertified, legal, or open items** (e.g., formal legal de-identification opinions, production validation, or executed vendor DPAs/BAAs).
-5. **Redacted PR References**: Private repository pull requests are referenced by redacted numeric IDs (e.g., `PR #16`) paired with `[INSERT_PUBLIC_OR_REDACTED_PR_LINK]` placeholders so no private organization names or broken URLs leak.
+5. **Redacted PR References**: Private repository pull requests are referenced by numeric ID only (e.g., `PR #16`), with proprietary links withheld under confidentiality and sanitized verification summaries provided in the evidence log. (*"Link withheld under client confidentiality; architectural patterns, test coverage, and claim boundaries are documented in the sanitized summary."*)
 
 ## Pre-Commit Governance
 
