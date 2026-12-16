@@ -6,9 +6,9 @@ Each case study in this repository documents real architectural reviews, threat-
 
 ## Case Study Index
 
-| Case Study | Domain | Frameworks & Regulations | Status | Entry Point |
-| :--- | :--- | :--- | :--- | :--- |
-| **Clinical AI Treatment Planner** | Healthcare / Dental AI (Multi-LLM + Local PMS Companion) | Ontario PHIPA, Federal PIPEDA, NIST AI RMF, ISO/IEC 42001 | Active Audit (Remediation In Progress) | [case-studies/clinical-ai-treatment-planner/](case-studies/clinical-ai-treatment-planner/README.md) |
+| Case Study | Domain | Clinic / Business Value | Frameworks & Regulations | Status | Entry Point |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Clinical AI Treatment Planner** | Healthcare / Dental AI (Multi-LLM + Local PMS Companion) | Keeps direct patient identity inside the clinic, blocks leaked logs and open production auth, keeps dentists in control of every draft, and maps the exact legal and technical steps left before live rollout. | Ontario PHIPA, Federal PIPEDA, NIST AI RMF, ISO/IEC 42001 | Active Audit (Remediation In Progress) | [case-studies/clinical-ai-treatment-planner/](case-studies/clinical-ai-treatment-planner/README.md) |
 
 ## Public-Boundary & Anonymization Policy (Fail-Closed)
 
